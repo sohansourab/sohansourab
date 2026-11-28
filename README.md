@@ -14,7 +14,7 @@
 
   <p>
     📖 Currently reading<br>
-    <em>On War</em> by Carl von Clausewitz
+    <em>The art of thinking clearly</em> by Rolf Dobelli
   </p>
 
 </div>
