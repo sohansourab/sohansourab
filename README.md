@@ -14,7 +14,7 @@
 
   <p>
     📖 Currently reading<br>
-    <em>The art of thinking clearly</em> by Rolf Dobelli
+    <em>White Nights</em> by fyodor dostoevsky
   </p>
 
 </div>
